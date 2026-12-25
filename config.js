@@ -1,6 +1,6 @@
 window.NEXORA_CONFIG = {
   SUPABASE_URL: "https://zjtcwgmzrlojkrazcoqz.supabase.co",
-  SUPABASE_ANON_KEY: " Publishable Key,
+  SUPABASE_ANON_KEY: "PASTE_YOUR_FULL_PUBLISHABLE_KEY_HERE",
   WHATSAPP_NUMBER: "",
   FACEBOOK_URL: "",
   INSTAGRAM_URL: "",
