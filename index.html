@@ -1,139 +1,150 @@
-
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080f1d">
-  <title>NEXORA — Premium Mobile & Gadgets</title>
-  <meta name="description" content="Discover smartphones, smartwatches, audio and everyday tech accessories at NEXORA.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body class="store-page">
-
-  <div class="announcement">
-    <div class="announcement-inner">
-      <div class="announcement-track">
-        <span>NEXORA</span><span>✦</span>
-        <span>Latest Smartphones</span><span>✦</span>
-        <span>Smartwatches</span><span>✦</span>
-        <span>Premium Gadgets</span><span>✦</span>
-        <span>Special Offers</span><span>✦</span>
-        <span>Customer Support: 8 AM – 10 PM</span><span>✦</span>
-        <span>Chapainawabganj, Bangladesh</span><span>✦</span>
-      </div>
-      <div class="announcement-track" aria-hidden="true">
-        <span>NEXORA</span><span>✦</span>
-        <span>Latest Smartphones</span><span>✦</span>
-        <span>Smartwatches</span><span>✦</span>
-        <span>Premium Gadgets</span><span>✦</span>
-        <span>Special Offers</span><span>✦</span>
-        <span>Customer Support: 8 AM – 10 PM</span><span>✦</span>
-        <span>Chapainawabganj, Bangladesh</span><span>✦</span>
-      </div>
-    </div>
-  </div>
-
-  <header class="site-header">
-    <div class="header-inner">
-      <button class="icon-button menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
-      <a class="brand" href="#home" aria-label="NEXORA home"><span class="brand-mark">N</span><span>NEXORA<span class="brand-dot">.</span></span></a>
-      <nav class="desktop-nav" aria-label="Main navigation">
-        <a href="#home">Home</a><a href="#products">Products</a><a href="#categories">Categories</a><a href="#offers">Offers</a><a href="#support">Support</a>
-      </nav>
-      <div class="header-actions">
-        <button class="icon-button" id="searchToggle" aria-label="Search products">⌕</button>
-        <button class="cart-button" id="cartOpen" aria-label="Open cart"><span class="cart-symbol">▱</span><span class="cart-label">Cart</span><span class="cart-count" id="cartCount">0</span></button>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <section class="promo-slider" id="home" aria-label="Featured collection">
-      <div class="slider-track">
-        <article class="slide slide-one is-active">
-          <div class="slide-content">
-            <span class="eyebrow"><span class="eyebrow-line"></span> THE NEXORA COLLECTION</span>
-            <p class="slide-kicker">TECH THAT MOVES WITH YOU</p>
-            <h1>Find your next<br><em>favourite</em> device.</h1>
-            <p class="slide-description">Thoughtfully selected smartphones and everyday essentials, all in one place.</p>
-            <a class="primary-button" href="#products">Explore products <span>↗</span></a>
-          </div>
-          <div class="slide-visual">
-            <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-            <div class="hero-product-frame"><div class="hero-product-glow"></div><div class="hero-product-image" id="heroProductImage"><span class="hero-device-fallback">N</span></div></div>
-            <div class="visual-caption"><span>01 / FEATURED</span><span>CURATED FOR YOU</span></div>
-          </div>
-          <span class="slide-number">01</span>
-        </article>
-        <article class="slide slide-two">
-          <div class="slide-content">
-            <span class="eyebrow"><span class="eyebrow-line"></span> EVERYDAY INNOVATION</span>
-            <p class="slide-kicker">A LITTLE MORE CONNECTED</p>
-            <h2>Small details.<br><em>Big difference.</em></h2>
-            <p class="slide-description">Explore smart accessories designed to make your daily routine easier.</p>
-            <a class="primary-button" href="#categories">Browse categories <span>↗</span></a>
-          </div>
-          <div class="slide-visual slide-visual-alt"><div class="floating-orb orb-a"></div><div class="floating-orb orb-b"></div><div class="hero-abstract-card"><span>NX</span><small>EVERYDAY TECH</small></div><div class="visual-caption"><span>02 / DISCOVER</span><span>MADE FOR DAILY LIFE</span></div></div>
-          <span class="slide-number">02</span>
-        </article>
-        <article class="slide slide-three">
-          <div class="slide-content">
-            <span class="eyebrow"><span class="eyebrow-line"></span> YOUR TECH DESTINATION</span>
-            <p class="slide-kicker">SIMPLE. SMART. NEXORA.</p>
-            <h2>Upgrade the way<br>you <em>experience</em> tech.</h2>
-            <p class="slide-description">From audio to wearables, find the essentials that fit your world.</p>
-            <a class="primary-button" href="#products">Shop the collection <span>↗</span></a>
-          </div>
-          <div class="slide-visual slide-visual-third"><div class="stacked-rings"></div><div class="hero-abstract-card"><span>∞</span><small>THE NEXT EVERYDAY</small></div><div class="visual-caption"><span>03 / NEXORA</span><span>TECH, REFINED</span></div></div>
-          <span class="slide-number">03</span>
-        </article>
-      </div>
-      <div class="slider-controls"><div class="slider-dots" id="sliderDots"><button class="is-active" aria-label="Go to slide 1"></button><button aria-label="Go to slide 2"></button><button aria-label="Go to slide 3"></button></div><div class="slider-arrows"><button class="slider-arrow" id="sliderPrev" aria-label="Previous slide">←</button><button class="slider-arrow" id="sliderNext" aria-label="Next slide">→</button></div></div>
-    </section>
-
-    <section class="brand-intro section-wrap">
-      <div><span class="eyebrow">WELCOME TO NEXORA</span><h2>Technology, <em>thoughtfully</em> chosen.</h2></div>
-      <p>Explore a considered collection of mobile devices and useful tech essentials. Find what fits your lifestyle, without the noise.</p>
-    </section>
-
-    <section class="section-wrap products-section" id="products">
-      <div class="section-heading"><div><span class="eyebrow">THE COLLECTION</span><h2>Featured <em>products</em></h2><p>Explore the latest additions to our store.</p></div><a class="text-link" href="#products">View collection <span>↗</span></a></div>
-      <div class="product-toolbar"><label class="search-field"><span>⌕</span><input id="productSearch" type="search" placeholder="Search products..." aria-label="Search products"></label><select id="categoryFilter" aria-label="Filter by category"><option value="">All categories</option><option value="Smartphones">Smartphones</option><option value="Smartwatches">Smartwatches</option><option value="Audio">Audio</option><option value="Accessories">Accessories</option></select></div>
-      <div class="product-grid" id="productGrid"><p class="loading">Loading products...</p></div>
-    </section>
-
-    <section class="section-wrap categories-section" id="categories">
-      <div class="section-heading"><div><span class="eyebrow">EXPLORE BY TYPE</span><h2>Find your <em>category</em></h2><p>A better way to discover everyday technology.</p></div></div>
-      <div class="category-grid">
-        <button class="category-card category-phone" data-category="Smartphones"><span class="category-index">01</span><span class="category-icon">▯</span><strong>Smartphones</strong><small>Power in your pocket</small><span class="category-arrow">↗</span></button>
-        <button class="category-card category-watch" data-category="Smartwatches"><span class="category-index">02</span><span class="category-icon">◷</span><strong>Smartwatches</strong><small>Stay in your rhythm</small><span class="category-arrow">↗</span></button>
-        <button class="category-card category-audio" data-category="Audio"><span class="category-index">03</span><span class="category-icon">♫</span><strong>Audio</strong><small>Sound made personal</small><span class="category-arrow">↗</span></button>
-        <button class="category-card category-accessories" data-category="Accessories"><span class="category-index">04</span><span class="category-icon">✳</span><strong>Accessories</strong><small>Little things, big help</small><span class="category-arrow">↗</span></button>
-      </div>
-    </section>
-
-    <section class="section-wrap offer-section" id="offers"><div class="offer-banner"><div class="offer-copy"><span class="eyebrow">A BETTER WAY TO SHOP</span><h2>Good tech.<br><em>Good choices.</em></h2><p>Explore current products and special prices available in our collection.</p><a class="light-button" href="#products">Discover offers <span>↗</span></a></div><div class="offer-art"><div class="offer-ring ring-one"></div><div class="offer-ring ring-two"></div><div class="offer-emblem">NX<span>TECH COLLECTION</span></div></div><span class="offer-watermark">NEXORA</span></div></section>
-
-    <section class="section-wrap why-section"><div class="section-heading"><div><span class="eyebrow">THE NEXORA APPROACH</span><h2>Shopping made <em>simple.</em></h2></div></div><div class="why-grid"><article><span>01</span><h3>Carefully selected</h3><p>A focused range of mobile devices and useful accessories.</p></article><article><span>02</span><h3>Clear information</h3><p>Product details and pricing presented simply and clearly.</p></article><article><span>03</span><h3>Here to help</h3><p>Reach out to our team whenever you need assistance.</p></article></div></section>
-
-    <section class="section-wrap support-section" id="support"><div class="support-copy"><span class="eyebrow">WE'RE HERE FOR YOU</span><h2>Need a little <em>help?</em></h2><p>Have a question about a product or an order? Get in touch with our team.</p></div><div class="support-actions"><a id="whatsappLink" class="support-link" href="#" target="_blank" rel="noopener"><span>◉</span><span><strong>WhatsApp</strong><small>Chat with our team</small></span><b>↗</b></a><button id="complaintOpen" class="support-link"><span>✉</span><span><strong>Send a message</strong><small>Questions or feedback</small></span><b>↗</b></button><div class="social-links"><a id="facebookLink" href="#" target="_blank" rel="noopener">Facebook ↗</a><a id="instagramLink" href="#" target="_blank" rel="noopener">Instagram ↗</a><a id="youtubeLink" href="#" target="_blank" rel="noopener">YouTube ↗</a></div></div></section>
-  </main>
-
-  <footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">N</span><span>NEXORA<span class="brand-dot">.</span></span></a><p>Technology, thoughtfully chosen.</p><div class="footer-nav"><a href="#home">Home</a><a href="#products">Products</a><a href="#categories">Categories</a><a href="#support">Support</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> NEXORA. All rights reserved.</span><a href="admin.html">Admin access ↗</a></div></footer>
-
-  <div class="modal-backdrop" id="cartModal"><section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="modal-heading"><div><span class="eyebrow">YOUR SELECTION</span><h2 id="cartTitle">Shopping cart</h2></div><button class="modal-close" data-close="cartModal" aria-label="Close">×</button></div><div id="cartItems" class="cart-items"><p class="fine-print">Your cart is empty.</p></div><div class="cart-summary"><span>Total</span><strong id="cartTotal">৳0</strong></div><button class="primary-button modal-submit" id="checkoutBtn">Continue to checkout <span>↗</span></button></section></div>
-
-  <div class="modal-backdrop" id="checkoutModal"><section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle"><div class="modal-heading"><div><span class="eyebrow">ALMOST THERE</span><h2 id="checkoutTitle">Your details</h2></div><button class="modal-close" data-close="checkoutModal" aria-label="Close">×</button></div><form id="checkoutForm" class="modal-form"><label>Full name<input name="name" required autocomplete="name" placeholder="Your name"></label><label>Phone number<input name="phone" type="tel" required autocomplete="tel" placeholder="01XXXXXXXXX"></label><label>Delivery area<input name="delivery_area" required placeholder="Area / District"></label><label>Full address<textarea name="address" required rows="2" placeholder="House, road, area and district"></textarea></label><label>Payment method<select name="payment" required><option value="Cash on Delivery">Cash on Delivery</option><option value="bKash">bKash</option><option value="Nagad">Nagad</option><option value="Rocket">Rocket</option><option value="Upay">Upay</option></select></label><label>Note (optional)<textarea name="note" rows="2" placeholder="Any additional information"></textarea></label><button class="primary-button modal-submit" type="submit">Place order <span>↗</span></button></form></section></div>
-
-  <div class="modal-backdrop" id="complaintModal"><section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="complaintTitle"><div class="modal-heading"><div><span class="eyebrow">CONTACT NEXORA</span><h2 id="complaintTitle">Send a message</h2></div><button class="modal-close" data-close="complaintModal" aria-label="Close">×</button></div><form id="complaintForm" class="modal-form"><label>Your name<input name="name" required placeholder="Your name"></label><label>Phone number<input name="phone" type="tel" required placeholder="01XXXXXXXXX"></label><label>Your message<textarea name="message" required rows="4" placeholder="How can we help?"></textarea></label><button class="primary-button modal-submit" type="submit">Send message <span>↗</span></button></form></section></div>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="config.js"></script>
-  <script src="app.js"></script>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NEXORA</title>
+<meta name="claude:search" content="NEXORA gadget shop with WhatsApp ordering: moving headline, product slider, search, cart, order form and admin panel. Dark blue and green theme.">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Poppins:wght@400;600;700&family=Montserrat:wght@600;800&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;color-scheme:light;--bg:#edf5f4;--card:#fff;--ink:#0b2545;--line:#c9dcdc;--g:#0a7d5a;--b:#0b3d91;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#071a2f;--card:#0f2942;--ink:#eaf6f4;--line:#24476a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#071a2f;--card:#0f2942;--ink:#eaf6f4;--line:#24476a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Hind Siliguri',sans-serif}
+button,input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;max-width:100%}
+button{cursor:pointer}
+.go{background:var(--g);border-color:var(--g);color:#fff}
+.tick{background:var(--b);color:#fff;overflow:hidden;white-space:nowrap;padding:6px 0}
+.tick div{display:inline-flex;animation:run 20s linear infinite}
+.tick span{min-width:100vw;padding-right:48px}
+@keyframes run{to{transform:translateX(-50%)}}
+header{background:linear-gradient(120deg,var(--b),var(--g));padding:14px;text-align:center;color:#fff}
+.logo{font:700 28px/1.3 'Hind Siliguri',sans-serif}
+.logo i{display:inline-block;width:52px;height:52px;line-height:52px;margin-right:10px;vertical-align:middle;text-align:center;font:italic 700 34px/50px 'Playfair Display',serif;color:#3b2300;background:linear-gradient(135deg,#fff3b0,#f2b632 45%,#c77d11);border:2px solid #ffe08a;border-radius:16px 4px;box-shadow:0 4px 12px #0006}.logo{letter-spacing:1px}footer .logo{background:#071a2f;color:#ffd66b;border-radius:14px;padding:16px;margin-bottom:14px}footer .logo small{display:block;font-size:15px;color:#fff;margin-top:6px}footer a{color:inherit}
+.bar{display:flex;gap:8px;max-width:960px;margin:10px auto 0}
+#q{flex:1;min-width:0;padding:12px;font-size:18px}
+main{max-width:960px;margin:auto;padding:14px}
+.slide{overflow:hidden;border-radius:14px;background:linear-gradient(120deg,var(--g),var(--b));color:#fff}
+#track{display:flex;transition:transform .8s}
+#track>div{min-width:100%;text-align:center;padding:20px;cursor:pointer}
+.pic{font-size:60px;text-align:center}.pic img{width:100%;height:130px;object-fit:contain}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:16px}
+article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;display:grid;gap:6px;align-content:end}
+dialog{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;width:min(440px,94vw);max-height:90%;padding:16px}
+dialog.side{margin:0;height:100%;max-height:100%;border-radius:0;width:min(330px,88vw)}
+#cart{margin-left:auto}#menu{margin-right:auto}
+form,.col{display:grid;gap:8px;margin-top:8px}
+.row{flex-wrap:wrap;display:flex;justify-content:space-between;gap:8px;align-items:center;border-bottom:1px solid var(--line);padding:6px 0}
+pre{white-space:pre-wrap;font:inherit}
+footer{text-align:center;padding:20px 14px}
+footer button{margin:3px}
+.adm{display:block;margin:14px 0 0 auto}
+.logo i{color:#fff;background:linear-gradient(145deg,#ff6b6b 0%,#e11d48 45%,#6d28d9 100%);border:1px solid #ff9a9a;text-shadow:1px 1px 0 #7f1035,2px 2px 0 #7f1035,3px 3px 4px #0008;box-shadow:inset 2px 2px 4px #fff8,inset -3px -3px 6px #0005,0 5px 0 #4c1d95,0 9px 14px #0007}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:14px}.foot a{font-size:12px;overflow-wrap:anywhere;text-align:left}.foot .adm{margin:0;flex:none}
+body,button,input,select,textarea,.logo{font-family:Poppins,'Hind Siliguri',sans-serif}
+#soc{display:flex;justify-content:center;flex-wrap:wrap;gap:6px}#soc button{width:62px;padding:6px 0;border:0;background:none;font-size:10px;display:grid;justify-items:center;gap:4px}#soc span{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:19px}
+.now{background:#e11d48;border-color:#e11d48;color:#fff;font-weight:600}
+.pic[data-view]{cursor:pointer}
+.logo{font:900 clamp(30px,9vw,46px)/1.4 Orbitron,sans-serif;letter-spacing:2px;text-shadow:0 2px 0 #9f1239,0 4px 0 #4c0519,0 7px 10px #0008}.logo i{font:900 30px/52px Orbitron,sans-serif;border:0;border-radius:0;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:linear-gradient(145deg,#fb923c,#e11d48 55%,#7f1d1d);width:52px;height:58px;line-height:58px}footer .logo{font-size:clamp(28px,8vw,40px)}
+header{background:#06101f;border-bottom:3px solid #14e0c4;box-shadow:0 3px 14px #14e0c499}.logo,footer .logo{font:800 clamp(34px,11vw,56px)/1.15 Montserrat,sans-serif;letter-spacing:1px;text-shadow:none;color:#fff;background:#06101f}footer .logo{padding:16px 6px}.logo em{font-style:normal;font-size:1.3em;line-height:1;background:linear-gradient(135deg,#a3e635 15%,#14e0c4 50%,#0ea5e9 85%);-webkit-background-clip:text;background-clip:text;color:transparent}.logo small,footer .logo small{display:block;margin:0;color:#e2e8f0;font:600 clamp(10px,3vw,14px)/1.6 Montserrat,sans-serif;letter-spacing:3px}
+.wa{display:block;margin-top:8px;padding:12px;border-radius:8px;background:#128c4a;color:#fff;text-align:center;font-weight:600}
+.logo,footer .logo{display:flex;justify-content:center;align-items:center;gap:10px;font-size:28px;text-align:left}.logo::before{content:'N';flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font:800 28px/1 Montserrat,sans-serif;color:#fff;background:linear-gradient(135deg,#65a30d,#0d9488 50%,#0369a1);box-shadow:0 3px 0 #064e63}.logo>div{order:0}.logo small,footer .logo small{display:none}.logo>div::after{content:'MOBILE & GADGET STORE';display:block;font:600 8px/1.4 Montserrat,sans-serif;letter-spacing:1.5px;color:#e2e8f0}
+</style><script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/fontawesome.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/brands.min.js"></script></head><body>
+<div class="tick"><div><span id="t1"></span><span id="t2" aria-hidden="true"></span></div></div>
+<header><div class="logo" role="img" aria-label="NEXORA Mobile and Gadget Store"><div>NE<em>X</em>ORA</div><small>MOBILE &amp; GADGET STORE</small></div>
+<div class="bar"><button data-open="menu" aria-label="Categories">☰</button><input id="q" type="search" placeholder="Search products" aria-label="Search products"><button data-open="cart">🛒 <span id="n"></span></button></div></header>
+<main><div class="slide"><div id="track"></div></div><h2 id="head"></h2><div id="grid"></div></main>
+<footer><div class="logo" role="img" aria-label="NEXORA Mobile and Gadget Store"><div>NE<em>X</em>ORA</div><small>MOBILE &amp; GADGET STORE</small></div><div id="soc"></div><div class="foot"><a href="https://wa.me/8801612017808" target="_blank" rel="noopener">WhatsApp: 01612017808</a><button class="adm" data-open="admin">Admin Panel</button></div></footer>
+<dialog id="menu" class="side"><button data-close>Close</button><div class="col" id="cats"></div></dialog>
+<dialog id="cart" class="side"><button data-close>Close</button><h3>Your Cart</h3><div id="items"></div>
+<form id="order"><input name="nm" required placeholder="Your name"><input name="ph" type="tel" required pattern="01[0-9]{9}" placeholder="Mobile (01XXXXXXXXX)"><textarea name="ad" required placeholder="Full address"></textarea>
+<select name="area" aria-label="Delivery area"><option value="60">Inside Dhaka ৳60</option><option value="120">Outside Dhaka ৳120</option></select>
+<select name="pay" aria-label="Payment"><option>Cash on Delivery</option><option>bKash</option><option>Nagad</option></select>
+<input name="trx" placeholder="Transaction ID (if already paid)"><small>For bKash/Nagad, we will confirm the payment number on WhatsApp.</small>
+<b id="total"></b><button class="go">Place Order</button></form><p id="out"></p></dialog>
+<dialog id="info"><button data-close>Close</button><div id="det"></div></dialog>
+<dialog id="admin"><button data-close>Close</button><h3>Admin (Demo)</h3>
+<form id="login"><p>This is not real security. Do not use your Gmail password. The first login is saved on this device.</p><input name="em" type="email" required placeholder="Your Gmail"><input name="pw" type="password" required minlength="6" placeholder="Admin password"><button class="go">Log in</button><p id="msg"></p></form>
+<div id="panel" hidden>
+<form id="set"><textarea name="tick" aria-label="Headline"></textarea><input name="fb" placeholder="Facebook link"><input name="wa" placeholder="WhatsApp link"><input name="tw" placeholder="Twitter link"><input name="ig" placeholder="Instagram link"><input name="yt" placeholder="YouTube link"><button class="go">Save</button></form>
+<form id="add"><b>New product</b><input name="n" required placeholder="Product name"><input name="c" required placeholder="Category"><input name="p" type="number" min="1" required placeholder="Price"><textarea name="d" required placeholder="Features and description"></textarea><label>Product photo<br><input name="img" type="file" accept="image/*"></label><button class="go">Add product</button></form>
+<h4>Products</h4><div id="list"></div><h4>Orders on this device</h4><div id="orders"></div></div></dialog>
+<script>
+const $=id=>document.getElementById(id),tk=v=>'৳'+Number(v).toLocaleString('en-IN');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const P=(n,c,i,p,d)=>({n,c,i,p,d});
+const pic=p=>p.i.startsWith('data:image/')?`<img src="${esc(p.i)}" alt="${esc(p.n)}">`:esc(p.i);
+const shrink=file=>new Promise((ok,no)=>{const m=new Image(),u=URL.createObjectURL(file);m.onload=()=>{const k=Math.min(1,600/Math.max(m.width,m.height)),c=document.createElement('canvas');c.width=m.width*k;c.height=m.height*k;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(m,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL('image/jpeg',.8))};m.onerror=no;m.src=u});
+let S={tick:'Welcome to NEXORA! Delivery: ৳60 inside Dhaka, ৳120 outside Dhaka.',links:{},orders:[],auth:null,products:[
+P('Smartphone','Mobile','📱',18500,'Sample details\nDisplay: 6.6 inch\nRAM/Storage: 8/128 GB\nBattery: 5000 mAh'),
+P('Smartwatch','Watch','⌚',3200,'Sample details\nHeart rate monitor\nBluetooth calling\nBattery: 5 days'),
+P('AirPods','AirPods','🎵',2400,'Sample details\nBluetooth 5.3\nCharging case'),
+P('Headphones','Headphones','🎧',2900,'Sample details\nWireless\nNoise reduction'),
+P('Power Bank','Others','🔋',1600,'Sample details\n10000 mAh')]};
+const D=S.products,T=S.tick;
+try{S=Object.assign(S,JSON.parse(localStorage.getItem('nexora')))}catch(e){}
+const old=['স্মার্টফোন','স্মার্টওয়াচ','এয়ারপডস','হেডফোন','পাওয়ার ব্যাংক'];
+S.products=S.products.map(p=>{const k=old.indexOf(p.n);return k<0?p:{...D[k],i:p.i,p:p.p}});
+if(S.tick.startsWith('নেক্সোরায়'))S.tick=T;
+const WA='8801612017808';
+if(!S.links.wa)S.links.wa='https://wa.me/'+WA;
+const save=()=>{try{localStorage.setItem('nexora',JSON.stringify(S));return true}catch(e){return false}};
+let cart=[],cat='All',at=0;
+const sum=()=>cart.reduce((s,p)=>s+p.p,0);
+function grid(){
+const q=$('q').value.trim().toLowerCase();
+const L=S.products.map((p,i)=>[p,i]).filter(([p])=>(q||cat==='All'||p.c===cat)&&(p.n+p.c+p.d).toLowerCase().includes(q));
+$('head').textContent=q?'Search results':cat==='All'?'All products':cat;
+$('grid').innerHTML=L.map(([p,i])=>`<article><div class="pic" data-view="${i}">${pic(p)}</div><b>${esc(p.n)}</b><span>${tk(p.p)}</span><button class="now" data-buy="${i}" data-now>Buy Now</button><button class="go" data-buy="${i}">Add to Cart</button></article>`).join('')||'<p>No products found.</p>';
+}
+function bill(){
+$('n').textContent=cart.length.toLocaleString('en-IN');
+$('items').innerHTML=cart.map((p,i)=>`<div class="row"><span>${esc(p.n)}<br>${tk(p.p)}</span><button data-rm="${i}">Remove</button></div>`).join('')||'<p>Your cart is empty.</p>';
+const f=+$('order').area.value;
+$('total').textContent=`Items ${tk(sum())} + Delivery ${tk(f)} = ${tk(sum()+f)}`;
+}
+function all(){
+$('t1').textContent=$('t2').textContent=S.tick;
+$('cats').innerHTML=['All',...new Set(S.products.map(p=>p.c))].map(c=>`<button data-cat="${esc(c)}">${esc(c)}</button>`).join('');
+const n=S.products.length;$('track').innerHTML=Array.from({length:Math.min(n,5)},(_,k)=>{const p=S.products[k%n];return `<div data-view="${k%n}"><div class="pic">${pic(p)}</div><b>${esc(p.n)}</b><br>${tk(p.p)}</div>`}).join('');
+$('soc').innerHTML=[['wa','WhatsApp','whatsapp','#25d366'],['fb','Facebook','facebook-f','#1877f2'],['tw','Twitter','twitter','#1d9bf0'],['ig','Instagram','instagram','#d62976'],['yt','YouTube','youtube','#e60000']].map(([k,l,n,c])=>`<button data-soc="${k}"><span style="background:${c}"><i class="fa-brands fa-${n}"></i></span>${l}</button>`).join('');
+$('list').innerHTML=S.products.map((p,i)=>`<div class="row">${esc(p.n)}<label>Change photo <input type="file" accept="image/*" data-img="${i}"></label><button data-del="${i}">Delete</button></div>`).join('');
+$('orders').innerHTML=S.orders.map(o=>`<pre class="row">${esc(o)}</pre>`).join('')||'<p>No orders yet.</p>';
+at=0;$('track').style.transform='';grid();bill();
+}
+setInterval(()=>{at=(at+1)%(Math.min(S.products.length,5)||1);$('track').style.transform=`translateX(-${at*100}%)`},3000);
+document.addEventListener('click',e=>{
+const b=e.target.closest('[data-open],[data-close],[data-view],[data-buy],[data-rm],[data-cat],[data-del],[data-soc]');
+if(!b)return;const d=b.dataset;
+if(d.open)$(d.open).showModal();
+else if('close' in d)b.closest('dialog').close();
+else if(d.view){const p=S.products[d.view];$('det').innerHTML=`<div class="pic">${pic(p)}</div><h3>${esc(p.n)}</h3><b>${tk(p.p)}</b><pre>${esc(p.d)}</pre><button class="go" data-buy="${d.view}">Buy Now</button>`;$('info').showModal()}
+else if(d.buy){cart.push(S.products[d.buy]);$('out').textContent='';bill();if($('info').open||'now' in d){$('info').close();$('cart').showModal()}}
+else if(d.rm){cart.splice(d.rm,1);bill()}
+else if(d.cat){cat=d.cat;$('q').value='';grid();$('menu').close()}
+else if(d.del){S.products.splice(d.del,1);save();all()}
+else if(d.soc){const u=S.links[d.soc];if(u&&u.startsWith('https://'))window.open(u,'_blank','noopener');else alertBox('Link not added')}
+});
+$('q').oninput=grid;
+$('order').onchange=bill;
+$('order').onsubmit=e=>{e.preventDefault();const f=e.target.elements;
+if(!cart.length)return $('out').textContent='Add a product to the cart first.';
+const o=[f.nm.value,f.ph.value,f.ad.value,...cart.map(p=>p.n),f.pay.value+' '+f.trx.value,$('total').textContent].join('\n');
+S.orders.unshift(o);save();cart=[];e.target.reset();all();
+const url='https://wa.me/'+WA+'?text='+encodeURIComponent('New order - NEXORA\n'+o);
+$('out').innerHTML=`Your order is not sent yet. Tap the button, then press Send in WhatsApp.<br><a class="wa" href="${url}" target="_blank" rel="noopener">Send order on WhatsApp</a>`;
+window.open(url,'_blank','noopener');
+};
+$('login').onsubmit=e=>{e.preventDefault();const f=e.target.elements,a=[f.em.value,f.pw.value];
+if(!S.auth){S.auth=a;save()}
+if(S.auth.join('\n')!==a.join('\n'))return $('msg').textContent='Email or password does not match.';
+e.target.hidden=true;$('panel').hidden=false;
+const s=$('set').elements;s.tick.value=S.tick;['fb','wa','tw','ig','yt'].forEach(k=>s[k].value=S.links[k]||'');
+};
+$('set').onsubmit=e=>{e.preventDefault();const f=e.target.elements;S.tick=f.tick.value;['fb','wa','tw','ig','yt'].forEach(k=>S.links[k]=f[k].value.trim());save();all()};
+const keep=()=>{if(!save())alertBox('Storage is full, so the photo was not saved.');all()};
+const alertBox=t=>{$('det').innerHTML=`<p>${t}</p>`;$('info').showModal()};
+const bad=()=>alertBox('Could not read the photo. Please use a JPG or PNG.');
+$('add').onsubmit=async e=>{e.preventDefault();const form=e.target,f=form.elements;let i='📦';try{if(f.img.files[0])i=await shrink(f.img.files[0])}catch(x){return bad()}S.products.push(P(f.n.value,f.c.value.trim(),i,+f.p.value,f.d.value));form.reset();keep()};
+$('list').onchange=async e=>{const t=e.target;if(!t.files[0])return;try{S.products[t.dataset.img].i=await shrink(t.files[0])}catch(x){return bad()}keep()};
+all();
+</script></body></html>
